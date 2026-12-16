@@ -175,6 +175,16 @@ textarea.ta{width:100%;border:none;background:transparent;resize:none;font:inher
 .methods p + p{margin-top:10px}
 .methods .mono{font-family:var(--mono);font-size:13px}
 
+/* SDK install block */
+.install{margin-top:44px;border:1px solid var(--line2);background:var(--paper);padding:24px 28px}
+.install h3{font-size:19px;font-weight:650;margin-bottom:6px}
+.install p{font-size:15.5px;color:var(--soft);line-height:1.6;max-width:900px}
+.install pre{margin-top:16px;background:var(--ink);color:var(--bg);font-family:var(--mono);font-size:14px;line-height:1.9;padding:16px 20px;overflow-x:auto}
+.install pre .c{color:var(--line2)}
+.install .reg{font-family:var(--mono);font-size:12.5px;color:var(--soft);margin-top:14px;display:flex;gap:22px;flex-wrap:wrap}
+.install .reg a{border-bottom:1px solid var(--red);padding:2px 0;color:var(--ink)}
+.install .reg a:hover{color:var(--red)}
+
 /* note + footer */
 .note{margin-top:54px;background:var(--paper);border:1px solid var(--line2);border-left:4px solid var(--red);padding:24px 28px;font-size:15.5px;line-height:1.65;color:var(--soft)}
 .note b{color:var(--ink)}
@@ -292,19 +302,3 @@ button{font:inherit;color:inherit}
 .foot-legal{margin-top:10px;display:flex;gap:8px 18px;flex-wrap:wrap;align-items:center}
 .foot-legal button{background:none;border:none;border-bottom:1px solid var(--line2);padding:0;cursor:pointer}
 .foot-legal button:hover{color:var(--ink);border-color:var(--red)}
-
-/* consent banner (Ledger bar, fixed overlay — never shifts the page) */
-.consent-banner{position:fixed;left:0;right:0;bottom:0;z-index:60;background:var(--paper);
-  border-top:3px solid var(--red);box-shadow:0 -14px 34px rgba(27,23,18,.16);padding:16px 0 18px}
-.consent-in{max-width:1180px;margin:0 auto;padding:0 44px;display:flex;align-items:center;justify-content:space-between;gap:28px}
-.consent-text{font-size:15px;line-height:1.55;color:var(--soft);max-width:700px}
-.consent-text a{color:var(--ink);border-bottom:1px solid var(--red);white-space:nowrap}
-.consent-actions{display:flex;gap:12px;flex:none}
-.consent-btn{min-height:44px;padding:11px 22px;font-size:15px;font-weight:600;line-height:1.2;
-  background:var(--paper);color:var(--ink);border:1.5px solid var(--ink);cursor:pointer}
-.consent-btn:hover{background:var(--ink);color:var(--bg)}
-@media (max-width:640px){
-  .consent-in{padding:0 20px;flex-direction:column;align-items:stretch;gap:12px}
-  .consent-actions{display:flex}
-  .consent-btn{flex:1;padding-left:10px;padding-right:10px}
-}
