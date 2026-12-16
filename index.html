@@ -158,15 +158,19 @@ if (navigator.globalPrivacyControl !== true) posthog.init('phc_nwznU63jZGLA4s2sD
 
     <div class="install">
       <h3>Install the SDK</h3>
-      <p>Version 0.6.0 is on PyPI and crates.io now; the npm package follows shortly. The rules layer has zero dependencies and runs anywhere. Add the optional ONNX extra in Python for the neural layer.</p>
+      <p>Version 0.6.0 is on PyPI, npm and crates.io. The rules layer has zero dependencies and runs anywhere. Add the optional ONNX extra in Python for the neural layer.</p>
       <pre><span class="c"># Python</span>
 pip install phi-pii-redact
 pip install "phi-pii-redact[onnx]"   <span class="c"># + neural layer</span>
+
+<span class="c"># TypeScript</span>
+npm install phi-pii-redact
 
 <span class="c"># Rust</span>
 cargo add phi-pii-redact</pre>
       <div class="reg">
         <a href="https://pypi.org/project/phi-pii-redact/" data-ph-capture="outbound_link_clicked" data-ph-props='{"target":"pypi"}'>PyPI &#8599;</a>
+        <a href="https://www.npmjs.com/package/phi-pii-redact" data-ph-capture="outbound_link_clicked" data-ph-props='{"target":"npm"}'>npm &#8599;</a>
         <a href="https://crates.io/crates/phi-pii-redact" data-ph-capture="outbound_link_clicked" data-ph-props='{"target":"crates_io"}'>crates.io &#8599;</a>
         <a href="https://github.com/ctrimm/phi-redact-sdk" data-ph-capture="outbound_link_clicked" data-ph-props='{"target":"github_sdk"}'>Source and docs &#8599;</a>
       </div>
